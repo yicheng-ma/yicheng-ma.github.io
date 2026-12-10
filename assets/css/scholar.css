@@ -347,9 +347,12 @@ li {
 
 .pub-text .pub-venue {
   font-size: 0.85em;
-  font-style: italic;
   color: var(--color-text-secondary);
   margin-bottom: 6px;
+}
+
+.pub-venue-name {
+  font-weight: 600;
 }
 
 .pub-text .pub-links {
@@ -621,7 +624,7 @@ blockquote {
   }
 }
 
-/* Publication subsections */
+/* Publication notes */
 .pub-note {
   font-size: 0.85em;
   color: var(--color-text-muted);
@@ -629,53 +632,8 @@ blockquote {
   margin-bottom: 20px;
 }
 
-.pub-subheading {
-  font-size: 0.9em;
-  font-weight: 700;
-  color: var(--color-text);
-  text-transform: none;
-  letter-spacing: 0.01em;
-  margin: 26px 0 16px;
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--color-border-light);
-}
-
-.pub-subheading:first-of-type {
-  margin-top: 8px;
-}
-
 .pub-entry.manuscript {
   opacity: 0.96;
-}
-
-#publications .pub-subheading {
-  font-size: 0.9em;
-  font-weight: 700;
-  color: var(--color-text);
-  margin: 34px 0 18px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--color-border);
-  line-height: 1.3;
-}
-
-#publications .pub-subheading:first-of-type {
-  margin-top: 18px;
-}
-
-#publications .pub-subheading-accepted {
-  color: #4a4a6a;
-}
-
-#publications .pub-subheading-accepted::after {
-  background: #d1fae5;
-}
-
-#publications .pub-subheading-review {
-  color: #4a4a6a;
-}
-
-#publications .pub-subheading-review::after {
-  background: var(--color-tag-bg);
 }
 
 /* ============================================================
@@ -988,6 +946,7 @@ blockquote {
 }
 
 .venue-badge.under-review {
+  margin-left: 0;
   background: #eef3f8;
   color: #52708c;
 }
@@ -1014,17 +973,6 @@ blockquote {
   background: rgba(255, 255, 255, 0.78);
   font-size: 0.78rem;
   line-height: 1.72;
-}
-
-#publications .pub-subheading {
-  margin: 30px 0 14px;
-  padding: 0;
-  border: 0;
-  color: #5b6877;
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 
 /* ---------- Experience and footer ---------- */

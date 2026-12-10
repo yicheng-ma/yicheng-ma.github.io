@@ -34,7 +34,7 @@ redirect_from:
     <p class="profile-eyebrow">Robot Learning &middot; Manipulation</p>
     <h1>Yicheng Ma</h1>
     <p class="profile-subtitle">
-      Research Assistant at <strong>Grasp Lab, Zhejiang University</strong>.<br>
+      Research Assistant at <strong>MAGIC Lab, National University of Singapore</strong>.<br>
       M.Sc. in Machine Learning at <strong>Nanyang Technological University</strong>.<br>
       <!-- Research Intern at <a href="https://www.a-star.edu.sg/simtech/research/adaptive-robotics-and-mechatronics-(arm)">A*STAR SIMTech ARM</a>, Singapore.<br> -->
       B.Eng. in Optoelectronic Information Engineering at <strong>Zhejiang University</strong>.
@@ -48,7 +48,8 @@ redirect_from:
 </div>
 <!-- ==================== BIO ==================== -->
 <p class="intro-copy">
-  I am currently a Research Assistant at the Grasp Lab, Zhejiang University. My research focuses on robot learning for dexterous manipulation, particularly generalizable and sample-efficient learning from limited demonstrations. I am interested in enabling robots to acquire complex manipulation skills and generalize them across objects, tasks, and environments.
+  <!-- I am currently a Research Assistant at the Grasp Lab, Zhejiang University. My research focuses on robot learning for dexterous manipulation, particularly generalizable and sample-efficient learning from limited demonstrations. I am interested in enabling robots to acquire complex manipulation skills and generalize them across objects, tasks, and environments. -->
+  I am currently a Research Assistant at the MAGIC Lab, National University of Singapore. My research focuses on robot learning for dexterous manipulation. I am interested in enabling robots to acquire complex manipulation skills and generalize them across objects, tasks, and environments.
 </p>
 <!-- My research focuses on robot learning for manipulation, with a particular interest in sample-efficient robot learning methods. Previously, I conducted research at the <a href="https://grasplab2022.github.io/">Grasp Lab</a> at Zhejiang University. I am currently exploring PhD opportunities in robot learning and manipulation and welcome inquiries via email. -->
 
@@ -82,8 +83,52 @@ redirect_from:
     (* equal contribution, &dagger; corresponding author)
   </p>
 
-  <!-- <h3 class="pub-subheading">Published / Accepted</h3> -->
-  <h3 class="pub-subheading pub-subheading-accepted">Published / Accepted</h3>
+  <!-- Pub: envdex -->
+  <div class="pub-entry">
+    <div class="pub-thumb">
+      <img src="images/env_dex.png" alt="env_dex_overview" loading="lazy" decoding="async" />
+    </div>
+    <div class="pub-text">
+      <div class="pub-title">EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry</div>
+      <div class="pub-authors">
+        <strong>Yicheng Ma*</strong>, Xidan Zhang*, Hongze Ke, Muyang Shi, Yiyang Liu, and Huixu Dong&dagger;
+      </div>
+      <div class="pub-venue">
+        <!-- IEEE/ASME Transactions on Mechatronics -->
+        <span class="venue-badge under-review">Under Review</span>
+      </div>
+      <details>
+        <summary class="pub-abstract-toggle">Abstract</summary>
+        <div class="pub-abstract">
+          Objects that are difficult to grasp directly often require sliding or pivoting against the environment before grasping. Learning such multi-stage behaviors is challenging, as changing contacts demand coordinated finger and wrist motions that are difficult to demonstrate or discover through reinforcement learning (RL) exploration. Object-pose trajectories provide compact task guidance but leave the required hand contacts unspecified. We present EnvDex, which learns dexterous manipulation with environmental contacts from a single object-pose trajectory and reconstructed scene geometry per task, without task-specific robot demonstrations as input. Our contact reset-state generator synthesizes grasp configurations and searches backward through preceding nonprehensile frames, combining mode-conditioned mechanical screening, inverse kinematics, and collision checks to construct temporally compatible reset states across Slide, Pivot, and Grasp modes. Using these reset states, Local Transition RL trains a shared goal-conditioned teacher on local object-motion transitions with adaptive resets and successful rollout-state propagation. Whole-Task RL then refines the policy for continuous whole-task execution. We distill successful teacher rollouts into point-cloud visuomotor policies for real-world deployment. Across five tasks, EnvDex achieves over 99% whole-task success with RL on two simulated robotic platforms and 35--70% success with distilled visuomotor policies on real-world UR5e--LEAP. 
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- Pub: equikey -->
+  <div class="pub-entry">
+    <div class="pub-thumb">
+      <img src="images/equikey.png" alt="equikey_teaser" loading="lazy" decoding="async" />
+    </div>
+    <div class="pub-text">
+      <div class="pub-title">EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation</div>
+      <div class="pub-authors">
+        Zhian Su*, Wei Yu*, <strong>Yicheng Ma</strong>, Xidan Zhang,  Weijie Kong, and Huixu Dong&dagger;
+      </div>
+      <div class="pub-venue">
+        <!-- IEEE/ASME Transactions on Mechatronics -->
+        <span class="venue-badge under-review">Under Review</span>
+      </div>
+      <details>
+        <summary class="pub-abstract-toggle">Abstract</summary>
+        <div class="pub-abstract">
+          Vision-Language-Action (VLA) models acquire broad semantic and visuomotor priors from large-scale robot data, yet adapting them to novel manipulation tasks remains challenging when only a single demonstration is available. In particular, a generalist VLA may recognize task-relevant objects and reuse familiar motor skills while still failing to infer the precise three-dimensional configurations required for successful execution. We introduce a hierarchical framework for one-shot VLA adaptation that integrates EquiKey, an object-centric SE(3)-equivariant keypose predictor, with EquiKey-VLA, a pretrained keypose-conditioned VLA policy. Given a single demonstration of a novel task, EquiKey learns to infer a sparse sequence of task-relevant keyposes, which provide explicit geometric guidance to the frozen EquiKey-VLA. During execution, the predicted keypose sequence is temporally scheduled as high-level geometric targets, while EquiKey-VLA generates dense continuous actions conditioned on the latest observation. On 10 one-shot OOD tasks in RoboTwin 2.0, our method achieves average success rates of 77.1% and 76.9% under the Easy and Hard settings, improving the strongest VLA baseline by 42.5% and 44.6% and the strongest task-specific one-shot adaptation baseline by 26.5% and 33.6%, respectively. In real-world one-shot Task-OOD experiments, our method achieves a 73.3% success rate, substantially outperforming the strongest baseline at 18.3%. These results demonstrate that sparse SE(3)-equivariant keypose guidance provides an effective interface for combining geometric inductive biases with the semantic and visuomotor capabilities of pretrained VLA models.
+        </div>
+      </details>
+    </div>
+  </div>
+
 
   <!-- Pub: SID -->
   <div class="pub-entry">
@@ -96,7 +141,7 @@ redirect_from:
         <strong>Yicheng Ma*</strong>, Wei Yu*, Zhian Su, Xidan Zhang, and Huixu Dong&dagger;
       </div>
       <div class="pub-venue">
-        Robotics: Science and Systems (RSS), 2026
+        <span class="pub-venue-name">Robotics: Science and Systems (RSS)</span>, 2026
         <span class="venue-badge oral">Oral Presentation</span>
       </div>
       <div class="pub-links">
@@ -127,7 +172,7 @@ redirect_from:
         Ruiteng Zhao, Wenshuo Wang, <strong>Yicheng Ma</strong>, Xiaocong Li, Francis E.H. Tay, Marcelo H. Ang Jr. and Haiyue Zhu&dagger;
       </div>
       <div class="pub-venue">
-        International Conference on Robotics and Automation (ICRA), 2026
+        <span class="pub-venue-name">International Conference on Robotics and Automation (ICRA)</span>, 2026
         <!-- <span class="venue-badge accepted">Accepted</span> -->
       </div>
       <div class="pub-links">
@@ -154,7 +199,7 @@ redirect_from:
         Zhian Su, <strong>Yicheng Ma</strong>, Haotian Guo, and Huixu Dong&dagger;
       </div>
       <div class="pub-venue">
-        IEEE Robotics and Automation Letters (RA-L), 2025
+        <span class="pub-venue-name">IEEE Robotics and Automation Letters (RA-L)</span>, 2025
         <!-- <span class="venue-badge accepted">Accepted</span> -->
       </div>
       <div class="pub-links">
@@ -183,7 +228,6 @@ redirect_from:
       </div>
       <div class="pub-venue">
         NTU Master's Dissertation
-        <!-- <span class="venue-badge under-review">Under Review</span> -->
       </div>
       <div class="pub-links">
         <a class="pub-link-button" href="https://dr.ntu.edu.sg/entities/publication/15700b4e-2de9-468b-bc27-2f076f0fa025" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -197,9 +241,6 @@ redirect_from:
     </div>
   </div>
 
-
-  <h3 class="pub-subheading pub-subheading-review">Manuscripts Under Review</h3>
-
   <!-- Pub: ForceForm -->
   <div class="pub-entry">
     <div class="pub-thumb">
@@ -212,7 +253,7 @@ redirect_from:
       </div>
       <div class="pub-venue">
         <!-- IEEE/ASME Transactions on Mechatronics -->
-        <!-- <span class="venue-badge under-review">Under Review</span> -->
+        <span class="venue-badge under-review">Under Review</span>
       </div>
       <details>
         <summary class="pub-abstract-toggle">Abstract</summary>
@@ -224,28 +265,6 @@ redirect_from:
   </div>
 
 
-  <!-- Pub: Gaussian Spotlight -->
-  <div class="pub-entry">
-    <div class="pub-thumb">
-      <img src="images/guassian_spotlight.png" alt="Gaussian Spotlight manipulation experiments" loading="lazy" decoding="async" />
-    </div>
-    <div class="pub-text">
-      <div class="pub-title">Gaussian Spotlight: Enhancing Visuomotor Policy Learning via Latent Spatial Keypoint Embedding</div>
-      <div class="pub-authors">
-        Mohan Liu*, <strong>Yicheng Ma*</strong>, Chang Su, Zhiyuan Yang, Shijun Yan, Pey Yuen Tao, and Haiyue Zhu&dagger;
-      </div>
-      <!-- <div class="pub-venue">
-        IEEE Robotics and Automation Letters (RA-L)
-        <span class="venue-badge under-review">Under Review</span>
-      </div> -->
-      <details>
-        <summary class="pub-abstract-toggle">Abstract</summary>
-        <div class="pub-abstract">
-          Generative visuomotor policies rely heavily on the conditioning representation to guide the synthesis of accurate and stable control sequences. Yet, standard visual encoders produce high-dimensional embeddings that often lose fine-grained spatial information while retaining substantial redundancy. To address this bottleneck, we propose Gaussian Spotlight, designed to construct a latent spatial keypoint embedding that serves as a more precise and manipulation-aware conditioning signal. Gaussian Spotlight first generates a state-conditioned anisotropic Gaussian Attention Field that selectively amplifies spatial regions critical for interaction. It then transforms these enhanced regions into implicit, latent keypoint embeddings via an attention-guided skip-layer aggregation pathway. Extensive experiments across diverse real-world manipulation tasks and simulation benchmarks demonstrate that Gaussian Spotlight consistently enhances policy performance.
-        </div>
-      </details>
-    </div>
-  </div>
 
   
 </section>
@@ -257,12 +276,21 @@ redirect_from:
 <h2 class="section-heading">Research Experience</h2>
 
 
+<!-- ---- NUS MAGIC Lab ---- -->
+<div class="exp-block">
+  <div class="exp-header">
+    <span class="exp-org">MAGIC Lab, National University of Singapore</span>
+    <span class="exp-role">&mdash; Research Assistant</span>
+    <span class="exp-date">Dec. 2026 &ndash; Present</span>
+  </div>
+</div>
+
 <!-- ---- Grasp Lab ---- -->
 <div class="exp-block">
   <div class="exp-header">
     <span class="exp-org">Grasp Lab, Zhejiang University</span>
     <span class="exp-role">&mdash; Research Assistant</span>
-    <span class="exp-date">Oct. 2025 &ndash; Present</span>
+    <span class="exp-date">Oct. 2025 &ndash; Nov. 2026</span>
   </div>
 </div>
 
