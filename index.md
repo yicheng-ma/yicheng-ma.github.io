@@ -100,7 +100,7 @@ redirect_from:
       <details>
         <summary class="pub-abstract-toggle">Abstract</summary>
         <div class="pub-abstract">
-          Objects that are difficult to grasp directly often require sliding or pivoting against the environment before grasping. Learning such multi-stage behaviors is challenging, as changing contacts demand coordinated finger and wrist motions that are difficult to demonstrate or discover through reinforcement learning (RL) exploration. Object-pose trajectories provide compact task guidance but leave the required hand contacts unspecified. We present EnvDex, which learns dexterous manipulation with environmental contacts from a single object-pose trajectory and reconstructed scene geometry per task, without task-specific robot demonstrations as input. Our contact reset-state generator synthesizes grasp configurations and searches backward through preceding nonprehensile frames, combining mode-conditioned mechanical screening, inverse kinematics, and collision checks to construct temporally compatible reset states across Slide, Pivot, and Grasp modes. Using these reset states, Local Transition RL trains a shared goal-conditioned teacher on local object-motion transitions with adaptive resets and successful rollout-state propagation. Whole-Task RL then refines the policy for continuous whole-task execution. We distill successful teacher rollouts into point-cloud visuomotor policies for real-world deployment. Across five tasks, EnvDex achieves over 99% whole-task success with RL on two simulated robotic platforms and 35--70% success with distilled visuomotor policies on real-world UR5e--LEAP. 
+          Objects that are difficult to grasp directly often require sliding or pivoting against the environment before grasping. Learning such multi-stage behaviors is challenging, as changing contacts demand coordinated finger and wrist motions that are difficult to demonstrate or discover through reinforcement learning (RL) exploration. Object-pose trajectories provide compact task guidance but leave the required hand contacts unspecified. We present EnvDex, which learns dexterous manipulation with environmental contacts from a single object-pose trajectory and reconstructed scene geometry per task, without task-specific robot demonstrations as input. Our contact reset-state generator synthesizes grasp configurations and searches backward through preceding nonprehensile frames, combining mode-conditioned mechanical screening, inverse kinematics, and collision checks to construct temporally compatible reset states across Slide, Pivot, and Grasp modes. Using these reset states, Local Transition RL trains a shared goal-conditioned teacher on local object-motion transitions with adaptive resets and successful rollout-state propagation. Whole-Task RL then refines the policy for continuous whole-task execution. We distill successful teacher rollouts into point-cloud visuomotor policies for real-world deployment. Across five tasks, EnvDex achieves over 99% whole-task success with RL on two simulated robotic platforms and 35--70% success with distilled visuomotor policies on real-world UR5e-LEAP. 
         </div>
       </details>
     </div>
@@ -214,6 +214,28 @@ redirect_from:
     </div>
   </div>
 
+  <!-- Pub: ForceForm -->
+  <div class="pub-entry">
+    <div class="pub-thumb">
+      <img src="images/forceform.png" alt="ForceForm gripper generation results" loading="lazy" decoding="async" />
+    </div>
+    <div class="pub-text">
+      <div class="pub-title">ForceForm: Robotic Gripper Generation via Differentiable Force Closure Optimization</div>
+      <div class="pub-authors">
+        Haoran Huang, Ziyi Zheng, <strong>Yicheng Ma</strong>, Zhaohui Lin,  I-Ming Chen, and Huixu Dong&dagger;
+      </div>
+      <div class="pub-venue">
+        <!-- IEEE/ASME Transactions on Mechatronics -->
+        <span class="venue-badge under-review">Under Review</span>
+      </div>
+      <details>
+        <summary class="pub-abstract-toggle">Abstract</summary>
+        <div class="pub-abstract">
+          Reliable manipulation in industrial settings critically depends on the geometric structure of task-specific robotic grippers. However, conventional manual design is prohibitively expensive and relies heavily on human experience, while current automated methods often lack strict physical constraints, leading to unreliable grasping. To address these challenges, we propose ForceForm, the first framework to leverage differentiable force-closure optimization for adaptive gripper geometry generation, enabling the systematic synthesis of highly stable designs. First, both objects and grippers are represented using truncated signed distance functions (TSDF) to enable fully differentiable contact kinematics. Second, we devise a composite energy function via a differentiable quadratic program. This representation unifies and generalizes both normal and shear (friction) stresses, allowing the direct optimization of robust wrench-space force closure. Third, to navigate the non-convex design landscape, MALA++, an enhanced Metropolis-Adjusted Langevin Algorithm, is introduced to successfully escape local minima and promote topological diversity. Extensive experiments demonstrate that our pipeline achieves 91.6% grasp success, 84.8% stability, and 84.9% robustness across thousands of object instances, outperforming the state-of-the-art Fit2Form baseline by 6.1%, 9.0%, and 11.2%, respectively. By bridging physically grounded modeling with generative AI, ForceForm provides promising pathways for future scalable and reliable gripper design.
+        </div>
+      </details>
+    </div>
+  </div>
 
   <!-- Pub: 3D-LOT -->
   <div class="pub-entry">
@@ -241,34 +263,7 @@ redirect_from:
     </div>
   </div>
 
-  <!-- Pub: ForceForm -->
-  <div class="pub-entry">
-    <div class="pub-thumb">
-      <img src="images/forceform.png" alt="ForceForm gripper generation results" loading="lazy" decoding="async" />
-    </div>
-    <div class="pub-text">
-      <div class="pub-title">ForceForm: Robotic Gripper Generation via Differentiable Force Closure Optimization</div>
-      <div class="pub-authors">
-        Haoran Huang, Ziyi Zheng, <strong>Yicheng Ma</strong>, Zhaohui Lin,  I-Ming Chen, and Huixu Dong&dagger;
-      </div>
-      <div class="pub-venue">
-        <!-- IEEE/ASME Transactions on Mechatronics -->
-        <span class="venue-badge under-review">Under Review</span>
-      </div>
-      <details>
-        <summary class="pub-abstract-toggle">Abstract</summary>
-        <div class="pub-abstract">
-          Reliable manipulation in industrial settings critically depends on the geometric structure of task-specific robotic grippers. However, conventional manual design is prohibitively expensive and relies heavily on human experience, while current automated methods often lack strict physical constraints, leading to unreliable grasping. To address these challenges, we propose ForceForm, the first framework to leverage differentiable force-closure optimization for adaptive gripper geometry generation, enabling the systematic synthesis of highly stable designs. First, both objects and grippers are represented using truncated signed distance functions (TSDF) to enable fully differentiable contact kinematics. Second, we devise a composite energy function via a differentiable quadratic program. This representation unifies and generalizes both normal and shear (friction) stresses, allowing the direct optimization of robust wrench-space force closure. Third, to navigate the non-convex design landscape, MALA++, an enhanced Metropolis-Adjusted Langevin Algorithm, is introduced to successfully escape local minima and promote topological diversity. Extensive experiments demonstrate that our pipeline achieves 91.6% grasp success, 84.8% stability, and 84.9% robustness across thousands of object instances, outperforming the state-of-the-art Fit2Form baseline by 6.1%, 9.0%, and 11.2%, respectively. By bridging physically grounded modeling with generative AI, ForceForm provides promising pathways for future scalable and reliable gripper design.
-        </div>
-      </details>
-    </div>
-  </div>
-
-
-
-  
 </section>
-
 
 <!-- ==================== RESEARCH EXPERIENCE ==================== -->
 <section id="research_experience"></section>
